@@ -36,7 +36,7 @@ input:
 output:
  path "IRFinder_Reference/"  ,emit:g_2_reference01_g_4 
 
-container "quay.io/viascientific/irfinder:1.0.0"
+container "quay.io/ummsbiocore/irfinder:1.0.0"
 
 script:
 """
@@ -66,7 +66,7 @@ input:
 output:
  path "${name}_IR.txt"  ,emit:g_4_txtFile00_g_6 
 
-container "quay.io/viascientific/irfinder:1.0.0"
+container "quay.io/ummsbiocore/irfinder:1.0.0"
 
 script:
 """
@@ -121,7 +121,7 @@ input:
 output:
  path "${comparison}_diff"  ,emit:g_10_inputDir00 
 
-container "quay.io/viascientific/irfinder:1.0.0"
+container "quay.io/ummsbiocore/irfinder:1.0.0"
 
 script:
 """
